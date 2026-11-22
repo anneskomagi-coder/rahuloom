@@ -14,7 +14,7 @@ const Proov2 = lazy(() => import('./pages/Proov2/Proov2'))
 
 export default function App() {
   return (
-    <>
+    <div className="app_1">
       <Analytics />
       <Header />
       <main>
