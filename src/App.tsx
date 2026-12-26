@@ -2,7 +2,7 @@ import { Suspense, lazy } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Header from './components/Header/Header'
 import Footer from './components/Footer/Footer'
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 const Avaleht = lazy(() => import('./pages/Avaleht/Avaleht'))
 const Minust = lazy(() => import('./pages/Minust/Minust'))
